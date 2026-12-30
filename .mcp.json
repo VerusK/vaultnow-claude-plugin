@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vaultnow": {
+      "type": "http",
+      "url": "https://app.vaultnow.co/mcp"
+    }
+  }
+}

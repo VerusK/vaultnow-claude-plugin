@@ -1,0 +1,10 @@
+{
+  "name": "vaultnow",
+  "displayName": "VaultNow",
+  "description": "Review monthly USDT and USDC inflows, outflows and net cash flow separately, with a breakdown of spending by category.",
+  "version": "1.0.0",
+  "author": { "name": "VaultNow" },
+  "homepage": "https://vaultnow.co/connect-ai-agents",
+  "privacyPolicyUrl": "https://vaultnow.co/privacy-policy",
+  "license": "Proprietary"
+}
